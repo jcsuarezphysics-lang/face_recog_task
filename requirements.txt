@@ -1,0 +1,4 @@
+opencv-python # for pre-processing 
+torch  # Pytorch DL framework 
+torchvision # Pytorch DL framework (computer vision)
+matplotlib # for fancy ouput 
